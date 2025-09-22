@@ -72,6 +72,5 @@
         </plugin>
        </plugins>
     </pluginManagement>
-    <directory>target/ to build_output/</directory>
   </build>
 </project>
